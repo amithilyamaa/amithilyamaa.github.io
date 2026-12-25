@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伊人直播_高清真人互动直播平台_伊人直播官网</title>
+<meta name="description" content="伊人直播是面向年轻用户的高清真人互动直播平台，提供美妆穿搭、才艺教学、生活分享等多元频道，支持实时互动与智能推荐。">
+<meta name="keywords" content="伊人直播,真人互动直播,高清直播平台,伊人直播官网,在线才艺直播">
+<meta name="author" content="伊人直播">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yirenzhibo.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="伊人直播_高清真人互动直播平台_伊人直播官网">
+<meta property="og:description" content="伊人直播汇聚多元频道与真人主播，高清画质、低延时互动，为你带来有温度的直播体验。">
+<meta property="og:url" content="https://www.yirenzhibo.example/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1200&q=60">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4b3ff2;
+  --brand-dark:#2e26c9;
+  --brand-soft:#ecebff;
+  --accent:#ff5d8f;
+  --ink:#1a1c2b;
+  --ink-2:#4a4d63;
+  --ink-3:#7b7f96;
+  --line:#e3e5f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(35,38,80,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:4.25rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:12px;padding:.5rem .8rem;font-size:.95rem;color:var(--ink-2);
+}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0 0 0 auto;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-cta{
+  margin-left:.6rem;background:var(--brand);color:#fff;border:0;border-radius:12px;
+  padding:.62rem 1.1rem;font-weight:700;font-size:.95rem;transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,93,143,.16),transparent 60%),
+    radial-gradient(700px 380px at 0% 0%,rgba(75,63,242,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--brand-soft);
+  color:var(--brand-dark);font-size:.82rem;font-weight:700;padding:.35rem .8rem;
+  border-radius:999px;letter-spacing:.04em;
+}
+h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.22;margin:1rem 0 .9rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  border-radius:14px;padding:.85rem 1.5rem;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(75,63,242,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3)}
+.hero-media{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(26,28,43,.78);color:#fff;
+  padding:.6rem .9rem;border-radius:12px;font-size:.85rem;backdrop-filter:blur(6px);
+}
+.live-dot{display:inline-block;width:.55rem;height:.55rem;border-radius:50%;background:#37e08b;margin-right:.45rem;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.1rem;margin:0 0 .5rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.filter-bar input{
+  flex:1 1 15rem;min-width:0;border:1px solid var(--line);background:#fff;border-radius:12px;
+  padding:.7rem 1rem;font-size:.95rem;color:var(--ink);
+}
+.filter-bar input::placeholder{color:var(--ink-3)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.48rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-count{font-size:.85rem;color:var(--ink-3);margin-left:auto}
+
+/* channel grid */
+.grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d6d8f2}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(255,255,255,.92);
+  color:var(--brand-dark);font-size:.76rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.card-live{
+  position:absolute;top:.75rem;right:.75rem;background:rgba(26,28,43,.75);color:#fff;
+  font-size:.74rem;padding:.2rem .55rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-3);margin-top:auto;padding-top:.4rem}
+.card-actions{display:flex;gap:.5rem;align-items:center}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.32rem .6rem;
+  font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#ffe9f1;border-color:var(--accent);color:#c9245e}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.empty-msg{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* feature list */
+.features{display:grid;gap:1.3rem;grid-template-columns:repeat(3,1fr)}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:box-shadow .25s,transform .25s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature-icon{
+  width:2.9rem;height:2.9rem;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+.feature p{color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split-media img{aspect-ratio:5/4;object-fit:cover}
+.split-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.split-list li{display:flex;gap:.7rem;font-size:.94rem;color:var(--ink-2)}
+.split-list li::before{
+  content:"✓";flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:.8rem;
+  display:grid;place-items:center;font-weight:800;margin-top:.2rem;
+}
+
+/* news */
+.news-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.3rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#d6d8f2;box-shadow:var(--shadow)}
+.news-item time{font-size:.8rem;color:var(--brand-dark);font-weight:700}
+.news-item h3{font-size:1rem;margin:.35rem 0 .4rem}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.15rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--brand)}
+summary{
+  cursor:pointer;padding:.95rem 0;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;list-style:none;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:700;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#7a5cf0);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 18px 40px rgba(46,38,201,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.86);max-width:38rem;margin:0 auto 1.5rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24);border-color:#fff;color:#fff}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta-band .btn-primary:hover{background:#f0f0ff}
+
+/* footer */
+.site-footer{background:#15172a;color:#c9cbdd;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h2{color:#fff;font-size:1.05rem;margin-bottom:.8rem}
+.site-footer p{font-size:.9rem;color:#a9acc4;margin:0 0 .8rem}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.footer-links a{font-size:.9rem;color:#a9acc4;transition:color .2s}
+.footer-links a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8c90ad;
+}
+.footer-logo{color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.6rem;display:block}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1a1c2b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;z-index:70;
+  box-shadow:0 10px 22px rgba(75,63,242,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .features{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.2rem 1rem;
+    box-shadow:0 12px 24px rgba(35,38,80,.08);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-cta{display:none}
+  .news-list{grid-template-columns:1fr}
+  .features{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0}
+  section{padding:2.4rem 0}
+  .result-count{margin-left:0}
+}
+@media (max-width:520px){
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.2rem}
+  .hero-stats{gap:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="伊人直播 首页">
+      <span class="logo-mark" aria-hidden="true">伊</span>伊人直播
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#channels">热门频道</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="nav-cta" id="joinBtn" type="button">立即进入</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清真人互动直播 · 每晚 19:00 准时开播</span>
+        <h1 id="hero-title">伊人直播：与<em>真实有趣的人</em>一起在线互动</h1>
+        <p class="lead">伊人直播是一个专注真人互动直播的在线平台。清爽的界面、稳定的高清画质与低延时连麦，让每一次进入直播间都轻松自然。无论你想看美妆穿搭、才艺展示，还是听一场生活分享，这里都有合适的主播与频道。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">浏览热门频道</a>
+          <a class="btn btn-ghost" href="#features">了解平台特色</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2000+</strong><span>活跃主播</span></div>
+          <div><strong>12</strong><span>内容频道</span></div>
+          <div><strong>4K</strong><span>最高画质</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=900&q=60" alt="伊人直播主播在补光灯前进行真人互动直播" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge"><span class="live-dot" aria-hidden="true"></span>正在直播 · 美妆穿搭频道</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="channels" aria-labelledby="channels-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="channels-title">热门直播频道</h2>
+        <p>伊人直播的频道按内容分类组织，你可以按标签筛选，也可以用关键词快速搜索，找到与自己兴趣相投的主播。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label class="visually-hidden" for="searchInput" style="position:absolute;left:-9999px">搜索频道</label>
+        <input id="searchInput" type="search" placeholder="搜索频道或主播关键词，如：美妆、声乐、舞蹈" autocomplete="off">
+        <div class="tags" role="group" aria-label="标签筛选">
+          <button class="tag-btn is-active" data-tag="全部" type="button">全部</button>
+          <button class="tag-btn" data-tag="美妆穿搭" type="button">美妆穿搭</button>
+          <button class="tag-btn" data-tag="才艺展示" type="button">才艺展示</button>
+          <button class="tag-btn" data-tag="生活分享" type="button">生活分享</button>
+          <button class="tag-btn" data-tag="知识教学" type="button">知识教学</button>
+        </div>
+        <span class="result-count" id="resultCount" aria-live="polite">共 6 个频道</span>
+      </div>
+
+      <div class="grid" id="channelGrid">
+        <article class="card" data-tag="美妆穿搭" data-keywords="美妆 穿搭 妆容 口红 通勤">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=640&q=60" alt="伊人直播美妆穿搭频道主播演示日常通勤妆容" loading="lazy" width="640" height="400">
+            <span class="card-tag">美妆穿搭</span>
+            <span class="card-live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>日常通勤妆实战</h3>
+            <p>从底妆遮瑕到唇色搭配，一步步拆解最适合办公室的清爽妆容，新手也能跟上节奏。</p>
+            <div class="card-meta">
+              <span>主播：林知夏</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="1286" aria-label="为日常通勤妆实战点赞">♥ <span>1286</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏日常通勤妆实战">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="才艺展示" data-keywords="声乐 唱歌 民谣 弹唱 吉他">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=640&q=60" alt="伊人直播才艺展示频道主播抱着吉他进行民谣弹唱直播" loading="lazy" width="640" height="400">
+            <span class="card-tag">才艺展示</span>
+            <span class="card-live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>深夜民谣弹唱会</h3>
+            <p>一把木吉他、一支麦克风，每晚十点陪你听歌点歌，连麦合唱环节人气最高。</p>
+            <div class="card-meta">
+              <span>主播：周雨桐</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="974" aria-label="为深夜民谣弹唱会点赞">♥ <span>974</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏深夜民谣弹唱会">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活分享" data-keywords="咖啡 手冲 生活 日常 好物">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=640&q=60" alt="伊人直播生活分享频道主播演示手冲咖啡过程" loading="lazy" width="640" height="400">
+            <span class="card-tag">生活分享</span>
+            <span class="card-live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>手冲咖啡十分钟</h3>
+            <p>用一只滤杯、一壶热水，讲清楚水温与研磨度的关系，边冲边聊居家生活的小确幸。</p>
+            <div class="card-meta">
+              <span>主播：苏念</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="742" aria-label="为手冲咖啡十分钟点赞">♥ <span>742</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏手冲咖啡十分钟">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="知识教学" data-keywords="英语 口语 学习 教学 发音">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=640&q=60" alt="伊人直播知识教学频道主播在白板前讲解英语口语发音" loading="lazy" width="640" height="400">
+            <span class="card-tag">知识教学</span>
+            <span class="card-live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>口语发音纠音课</h3>
+            <p>连麦开口读句子，主播逐词纠正重音与连读，适合想在实际场景中自信表达的人。</p>
+            <div class="card-meta">
+              <span>主播：陈一诺</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="1120" aria-label="为口语发音纠音课点赞">♥ <span>1120</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏口语发音纠音课">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="才艺展示" data-keywords="舞蹈 爵士 古典舞 形体 教学">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=640&q=60" alt="伊人直播才艺展示频道主播进行爵士舞组合示范" loading="lazy" width="640" height="400">
+            <span class="card-tag">才艺展示</span>
+            <span class="card-live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>爵士舞组合带练</h3>
+            <p>慢速分解加完整连贯，屏幕前跟着做就行。每周上新一支组合，节奏明快易上手。</p>
+            <div class="card-meta">
+              <span>主播：许诺</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="856" aria-label="为爵士舞组合带练点赞">♥ <span>856</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏爵士舞组合带练">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="美妆穿搭" data-keywords="穿搭 配色 衣橱 风格 造型">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=640&q=60" alt="伊人直播美妆穿搭频道主播展示季节衣橱配色搭配" loading="lazy" width="640" height="400">
+            <span class="card-tag">美妆穿搭</span>
+            <span class="card-live">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>衣橱配色实验室</h3>
+            <p>用有限的基础款搭出多种风格，现场试穿并给出购买建议，帮你少买不踩雷。</p>
+            <div class="card-meta">
+              <span>主播：顾南乔</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="1032" aria-label="为衣橱配色实验室点赞">♥ <span>1032</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏衣橱配色实验室">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-msg" id="emptyMsg" hidden>没有找到匹配的频道，试试“美妆”“声乐”或切换到“全部”标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="features-title">为什么选择伊人直播</h2>
+        <p>我们把观看体验和主播体验放在同等重要的位置，从画质、延时到互动工具都做了针对性优化。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">清</div>
+          <h3>高清画质，细节清晰</h3>
+          <p>自适应码率技术会根据网络状况自动切换清晰度，弱网环境下依然保持画面流畅，妆容与舞蹈动作都看得清楚。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">互</div>
+          <h3>低延时实时互动</h3>
+          <p>弹幕、公屏与连麦请求的响应速度经过优化，主播能及时收到你的提问与建议，互动过程自然不卡顿。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">荐</div>
+          <h3>兴趣推荐更懂你</h3>
+          <p>根据你常看的频道类型与停留时长，伊人直播会调整首页推荐顺序，减少无效浏览，把合适的主播排在前面。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">护</div>
+          <h3>社区秩序与审核</h3>
+          <p>平台配备内容审核与举报处理机制，违规言论及时处理，直播间内可一键反馈，让交流环境保持友好。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">适</div>
+          <h3>多端适配体验一致</h3>
+          <p>网页端、移动端采用同一套响应式布局，手机竖屏与平板横屏都能顺畅操作，切换设备进度自动同步。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">档</div>
+          <h3>直播回放可收藏</h3>
+          <p>常看的主播开播后可开启提醒，精彩片段支持收藏与回看，错过的知识教学课也能随时补上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=60" alt="伊人直播内容制作团队在摄影棚内调试直播设备" loading="lazy" width="800" height="640">
+      </div>
+      <div>
+        <h2 id="about-title">关于伊人直播</h2>
+        <p>伊人直播于 2021 年上线，定位为面向年轻人的真人互动直播平台。团队由内容运营、音视频技术与社区安全三部分构成，坚持「真实表达、友好交流」的内容取向，鼓励主播展示专业与生活的一面，而不是刻意迎合。</p>
+        <p>目前平台已开放美妆穿搭、才艺展示、生活分享、知识教学四大内容方向，并在每季度孵化新的主题频道。我们为主播提供统一的录制规范、灯光建议与开播培训，也让观众获得更稳定的观看体验。</p>
+        <ul class="split-list">
+          <li>主播实名认证与内容规范双重把关，乱象更少</li>
+          <li>频道运营团队长期维护选题，内容更新有节奏</li>
+          <li>观众可通过举报与建议入口参与社区共建</li>
+          <li>夜间与节假日安排加派值守，保证开播稳定</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="news-title">平台动态与直播资讯</h2>
+        <p>伊人直播的最新活动、频道上新与主播成长故事，都会在这里第一时间更新。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-18">2026年12月18日</time>
+          <h3>冬季主题频道上线，暖色调直播间同步开放</h3>
+          <p>本次冬季主题围绕居家穿搭与冬季护肤展开，共有十余位主播推出系列直播，观众可在频道页按标签筛选感兴趣的内容。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-10">2026年12月10日</time>
+          <h3>连麦队列优化，互动等待时间明显缩短</h3>
+          <p>新版互动队列支持预先填写连麦主题，主播可据此安排节奏，观众也能看到自己的等待位次，整体体验更透明。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-29">2026年11月29日</time>
+          <h3>知识教学频道新增技能类直播课</h3>
+          <p>除语言学习外，新加入了收纳整理、视频剪辑入门等主题，课程时长控制在四十分钟内，适合通勤与午休时段观看。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026年11月15日</time>
+          <h3>年度主播成长计划公布，开放新一批招募</h3>
+          <p>计划面向零基础创作者，提供直播设备建议、镜头表现指导与频道推荐位支持，帮助素人主播顺利完成首播。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于伊人直播的观看、互动与开播，这里有最常被问到的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>观看伊人直播需要下载客户端吗？</summary>
+          <p>不需要。伊人直播支持直接在浏览器中观看，手机与电脑都能流畅打开。若希望获得更稳定的连麦与消息提醒体验，也可以选择对应的移动端版本。</p>
+        </details>
+        <details>
+          <summary>如何找到自己感兴趣的主播？</summary>
+          <p>在频道页可以使用标签筛选与关键词搜索，输入“美妆”“声乐”“舞蹈”等词即可快速定位。收藏过的主播会在开播前提醒你，避免错过。</p>
+        </details>
+        <details>
+          <summary>直播画质可以手动调整吗？</summary>
+          <p>可以。播放器右下角提供清晰度选项，包含自动、高清与超清三档。网络波动时建议选择自动，由系统根据带宽动态匹配。</p>
+        </details>
+        <details>
+          <summary>遇到不当言论怎么办？</summary>
+          <p>在对应消息旁点击反馈入口，选择举报类型并提交说明，平台审核会尽快处理。你也可以直接退出该直播间，系统会减少相关内容推荐。</p>
+        </details>
+        <details>
+          <summary>想成为伊人直播的主播需要哪些准备？</summary>
+          <p>只需完成实名认证并阅读内容规范，准备一台摄像头清晰的设备与稳定网络即可开播。平台会提供开播培训，帮助新人快速熟悉互动节奏。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-title">准备好加入伊人直播了吗</h2>
+        <p>无论是想找一场放松的才艺直播，还是准备开启自己的第一场直播，现在都可以直接进入频道，体验高清流畅的真人互动。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="ctaJoin" type="button">立即进入直播大厅</button>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">伊人直播</span>
+        <p>伊人直播是专注真人互动直播的在线平台，提供美妆穿搭、才艺展示、生活分享与知识教学等频道，致力于让真实的表达被更多人看见。</p>
+      </div>
+      <nav aria-label="页脚导航">
+        <h2>快速导航</h2>
+        <ul class="footer-links">
+          <li><a href="#channels">热门频道</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>内容方向</h2>
+        <ul class="footer-links">
+          <li><a href="#channels">美妆穿搭直播</a></li>
+          <li><a href="#channels">才艺展示直播</a></li>
+          <li><a href="#channels">生活分享直播</a></li>
+          <li><a href="#channels">知识教学直播</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 伊人直播 版权所有</span>
+      <span>真实表达 · 友好交流 · 高清互动直播</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "伊人直播",
+  "url": "https://www.yirenzhibo.example/",
+  "description": "伊人直播是面向年轻用户的高清真人互动直播平台，提供美妆穿搭、才艺教学、生活分享等多元频道。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "伊人直播",
+    "url": "https://www.yirenzhibo.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yirenzhibo.example/#channels?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭':'菜单';
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var cards=document.querySelectorAll('#channelGrid .card');
+  var countEl=document.getElementById('resultCount');
+  var emptyMsg=document.getElementById('emptyMsg');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tagOk = activeTag==='全部' || card.dataset.tag===activeTag;
+      var kw=(card.dataset.keywords+' '+card.dataset.tag+' '+card.querySelector('h3').textContent+' '+card.querySelector('p').textContent).toLowerCase();
+      var qOk = q==='' || kw.indexOf(q)>-1;
+      var show = tagOk && qOk;
+      card.hidden=!show;
+      if(show) shown++;
+    });
+    countEl.textContent='共 '+shown+' 个频道';
+    emptyMsg.hidden = shown!==0;
+  }
+
+  searchInput.addEventListener('input',applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('is-active');});
+      btn.classList.add('is-active');
+      activeTag=btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('liked')){
+        n-=1; btn.classList.remove('liked'); toast('已取消点赞');
+      }else{
+        n+=1; btn.classList.add('liked'); toast('感谢点赞，主播已收到你的支持');
+      }
+      btn.dataset.count=n; span.textContent=n;
+      btn.setAttribute('aria-pressed',btn.classList.contains('liked')?'true':'false');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      toast(saved?'已加入我的收藏':'已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制，快去分享给朋友吧');})
+        .catch(function(){toast('复制失败，请手动复制地址栏链接');});
+      }else{
+        toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* 进入直播大厅 */
+  function goChannels(){
+    document.getElementById('channels').scrollIntoView({behavior:'smooth'});
+    toast('直播大厅已为你展开，挑选一个频道开始观看吧');
+  }
+  var joinBtn=document.getElementById('joinBtn');
+  var ctaJoin=document.getElementById('ctaJoin');
+  if(joinBtn) joinBtn.addEventListener('click',goChannels);
+  if(ctaJoin) ctaJoin.addEventListener('click',goChannels);
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
